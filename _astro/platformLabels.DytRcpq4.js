@@ -1,0 +1,1 @@
+function e(e){return{unknown:`Streaming availability unknown`,netflix:`Netflix`,zee5:`ZEE5`,aha:`aha`,"prime-video":`Prime Video`,hotstar:`JioHotstar`,"etv-win":`ETV Win`}[e]??e.split(`-`).map(e=>e&&e[0].toUpperCase()+e.slice(1)).join(` `)}export{e as t};
